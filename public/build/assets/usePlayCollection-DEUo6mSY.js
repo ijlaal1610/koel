@@ -1,0 +1,1 @@
+import{a as e}from"./socketService-q-tMV4jV.js";import{A as t,v as n}from"./app-DL8CplSy.js";var r=()=>{let{go:r,url:i}=t(),{toastWarning:a}=e();return{playCollection:async(e,{shuffle:t=!1,emptyMessage:o})=>{let s=await e();s.length?(n().queueAndPlay(s,t),r(i(`queue`))):a(o)}}};export{r as t};

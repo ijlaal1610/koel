@@ -1,0 +1,1 @@
+import{s as e}from"./runtime-core.esm-bundler-QuGWZYBh.js";import{t}from"./commonStore-ByI7_uQ0.js";var n=()=>({isPlus:e(()=>t.state.koel_plus.active),license:{shortKey:t.state.koel_plus.short_key,customerName:t.state.koel_plus.customer_name,customerEmail:t.state.koel_plus.customer_email}});export{n as t};

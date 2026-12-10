@@ -1,0 +1,1 @@
+import{In as e}from"./socketService-q-tMV4jV.js";function t(t,n){return e(t,n)}export{t};

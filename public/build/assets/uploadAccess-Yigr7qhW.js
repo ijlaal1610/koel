@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-XKyaHtl9.js";import{y as t}from"./commonStore-ByI7_uQ0.js";import{t as n}from"./usePolicies-B6WNvGf7.js";var r=e(t(),1),i=()=>!r.default.any&&n().currentUserCan.uploadSongs();export{i as t};

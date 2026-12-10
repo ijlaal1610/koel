@@ -1,0 +1,1 @@
+import{Dn as e}from"./socketService-q-tMV4jV.js";import{gt as t}from"./runtime-core.esm-bundler-QuGWZYBh.js";var n=(n,r)=>{let{get:i,set:a}=e(),o=()=>`${t(n)}-sort-field`,s=()=>`${t(n)}-sort-order`;return{getSavedSort:()=>({sortField:i(o())??r,sortOrder:i(s())??`asc`}),saveSort:(e,t)=>{a(o(),e),a(s(),t)}}};export{n as t};

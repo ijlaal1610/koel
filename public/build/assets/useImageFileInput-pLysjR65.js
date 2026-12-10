@@ -1,0 +1,1 @@
+var e=()=>({readAsDataUrl:(e,t)=>{let n=new FileReader;n.addEventListener(`load`,async()=>await t(n.result),{once:!0}),n.readAsDataURL(e)}}),t=t=>{let{readAsDataUrl:n}=e();return{onImageInputChange:e=>{let r=e.target;r.files&&r.files.length&&(n(r.files[0],e=>t.onImageDataUrl(e)),r.value=``)}}};export{e as n,t};

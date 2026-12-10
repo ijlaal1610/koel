@@ -1,0 +1,1 @@
+import{N as e,Vt as t,d as n,u as r,v as i,vt as a,w as o}from"./runtime-core.esm-bundler-QuGWZYBh.js";import{v as s}from"./symbols-Diw7Q7QX.js";var c=i({__name:`ScreenHeaderSpace`,setup(i){let c=o(s,null);return(i,o)=>a(c)?(e(),n(`div`,{key:0,style:t({height:`${a(c).expandedHeight.value}px`}),"aria-hidden":`true`,class:`shrink-0`},null,4)):r(``,!0)}});export{c as t};

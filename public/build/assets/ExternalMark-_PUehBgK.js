@@ -1,0 +1,1 @@
+import{Ot as e}from"./socketService-q-tMV4jV.js";import{N as t,R as n,d as r,g as i,v as a,vt as o}from"./runtime-core.esm-bundler-QuGWZYBh.js";var s={class:`opacity-50!`},c=a({__name:`ExternalMark`,setup(a){return(a,c)=>{let l=n(`Icon`);return t(),r(`span`,s,[i(l,{icon:o(e)},null,8,[`icon`])])}}});export{c as t};

@@ -1,0 +1,1 @@
+import{Sr as e}from"./socketService-q-tMV4jV.js";import{M as t,N as n}from"./app-DL8CplSy.js";function r(e){var n=e.length;return n?e[t(0,n-1)]:void 0}function i(e){return r(n(e))}function a(t){return(e(t)?r:i)(t)}export{a as t};

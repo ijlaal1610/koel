@@ -1,0 +1,1 @@
+import{vn as e}from"./socketService-q-tMV4jV.js";var t={fetchAll:async()=>await e.get(`genres`),fetchOne:async t=>await e.get(`genres/${t}`)};export{t};

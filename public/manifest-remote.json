@@ -1,0 +1,16 @@
+{
+    "name": "Koel Remote Controller",
+    "start_url": "https://play.lumeza.in/remote",
+    "display": "standalone",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "https://play.lumeza.in/img/icon.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        }
+    ],
+    "background_color": "#111111",
+    "description": "Personal audio streaming service that works.",
+    "theme_color": "#111111"
+}

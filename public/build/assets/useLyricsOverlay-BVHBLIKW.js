@@ -1,0 +1,1 @@
+import{lt as e}from"./runtime-core.esm-bundler-QuGWZYBh.js";var t=e(!1),n=()=>({isLyricsOverlayOpen:t,openLyricsOverlay:()=>t.value=!0,closeLyricsOverlay:()=>t.value=!1});export{n as t};

@@ -1,0 +1,1 @@
+var e=()=>Math.min(window.devicePixelRatio,2);export{e as t};

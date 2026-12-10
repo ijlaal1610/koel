@@ -1,0 +1,1 @@
+import{w as e}from"./app-DL8CplSy.js";var t=.8,n=({fftSize:n,smoothing:r=t})=>{let i=e.analyzer;return i.fftSize=n,i.smoothingTimeConstant=r,i},r=t=>{let n=0,r=!1,i=()=>{n=requestAnimationFrame(i),!(r&&e.element?.paused)&&(t(),r=!0)};return n=requestAnimationFrame(i),()=>cancelAnimationFrame(n)};export{n,r as t};

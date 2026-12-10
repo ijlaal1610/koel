@@ -1,0 +1,1 @@
+@keyframes marquee{0%{left:-50%}to{left:100%}}.marquee{animation:marquee 3s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.marquee{animation:none}}

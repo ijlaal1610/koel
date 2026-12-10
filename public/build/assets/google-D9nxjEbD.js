@@ -1,0 +1,1 @@
+var e=`/build/assets/google-BtSoZVCH.svg`;export{e as t};

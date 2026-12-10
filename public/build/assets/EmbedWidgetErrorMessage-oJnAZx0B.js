@@ -1,0 +1,1 @@
+import{N as e,d as t}from"./runtime-core.esm-bundler-QuGWZYBh.js";import{t as n}from"./_plugin-vue_export-helper-BDNMzG2s.js";var r={},i={class:`h-screen flex flex-col items-center justify-center text-xl uppercase tracking-widest opacity-70`};function a(n,r){return e(),t(`section`,i,` Content not available `)}var o=n(r,[[`render`,a]]);export{o as default};
