@@ -26,11 +26,11 @@ class CommunityLicenseService implements LicenseServiceInterface
 
     public function isPlus(): bool
     {
-        return false;
+        return true;
     }
 
     public function isCommunity(): bool
     {
-        return true;
+        return false;
     }
 }

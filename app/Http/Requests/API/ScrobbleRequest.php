@@ -12,6 +12,6 @@ class ScrobbleRequest extends Request
     /** @inheritdoc */
     public function rules(): array
     {
-        return ['timestamp' => [Rule::required(), Rule::numeric()]];
+        return ['timestamp' => ['nullable', 'numeric']];
     }
 }

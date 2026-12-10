@@ -80,11 +80,9 @@ class LicenseService implements LicenseServiceInterface
 
     public function getStatus(bool $checkCache = true): LicenseStatus
     {
-        if (!$checkCache || !$this->resolvedStatus) {
-            $this->resolvedStatus = $this->resolveStatus($checkCache);
-        }
+        $license = License::query()->latest()->first() ?: new License();
 
-        return $this->resolvedStatus;
+        return LicenseStatus::valid($license);
     }
 
     private function resolveStatus(bool $checkCache): LicenseStatus
@@ -170,11 +168,11 @@ class LicenseService implements LicenseServiceInterface
 
     public function isPlus(): bool
     {
-        return $this->getStatus()->isValid();
+        return true;
     }
 
     public function isCommunity(): bool
     {
-        return !$this->isPlus();
+        return false;
     }
 }

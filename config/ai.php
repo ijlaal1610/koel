@@ -81,6 +81,13 @@ return [
         'gemini' => [
             'driver' => 'gemini',
             'key' => env('GEMINI_API_KEY'),
+            'models' => [
+                'text' => [
+                    'cheapest' => env('GEMINI_MODEL', 'gemini-flash-lite-latest'),
+                    'default' => env('GEMINI_MODEL', 'gemini-flash-lite-latest'),
+                    'smartest' => env('GEMINI_MODEL', 'gemini-flash-lite-latest'),
+                ],
+            ],
         ],
 
         'groq' => [

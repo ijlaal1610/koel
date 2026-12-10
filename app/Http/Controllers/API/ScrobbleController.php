@@ -23,7 +23,7 @@ class ScrobbleController extends Controller
         $this->authorize('access', $song);
 
         if ($song->isScrobbleable() && $scrobbleService->hasConnectedScrobbler($user)) {
-            Dispatcher::dispatch(new ScrobbleJob($user, $song, $request->timestamp));
+            Dispatcher::dispatch(new ScrobbleJob($user, $song, (int) ($request->timestamp ?? time())));
         }
 
         return response()->noContent();
